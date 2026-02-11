@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145111411712",
+    "project_id": "erpsystem-c8f60",
+    "storage_bucket": "erpsystem-c8f60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145111411712:android:297976997ed171d992bce5",
+        "android_client_info": {
+          "package_name": "com.example.erp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyli3vXc1_TtbYQ_xId9kEwyK_ggRQ9IY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
